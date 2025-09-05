@@ -1,0 +1,56 @@
+[04-Sep-2025 18:10:55 UTC] PHP Fatal error:  Uncaught Error: Call to a member function get_gallery_image_ids() on bool in C:\Users\rajat\Local Sites\ecomm\app\public\wp-content\plugins\elementor\modules\ai\module.php:351
+Stack trace:
+#0 C:\Users\rajat\Local Sites\ecomm\app\public\wp-includes\class-wp-hook.php(324): Elementor\Modules\Ai\Module->get_product_images_ajax('')
+#1 C:\Users\rajat\Local Sites\ecomm\app\public\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#2 C:\Users\rajat\Local Sites\ecomm\app\public\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#3 C:\Users\rajat\Local Sites\ecomm\app\public\wp-admin\admin-ajax.php(192): do_action('wp_ajax_element...')
+#4 {main}
+  thrown in C:\Users\rajat\Local Sites\ecomm\app\public\wp-content\plugins\elementor\modules\ai\module.php on line 351
+[04-Sep-2025 18:13:23 UTC] PHP Fatal error:  Uncaught Error: Call to a member function get_gallery_image_ids() on bool in C:\Users\rajat\Local Sites\ecomm\app\public\wp-content\plugins\elementor\modules\ai\module.php:351
+Stack trace:
+#0 C:\Users\rajat\Local Sites\ecomm\app\public\wp-includes\class-wp-hook.php(324): Elementor\Modules\Ai\Module->get_product_images_ajax('')
+#1 C:\Users\rajat\Local Sites\ecomm\app\public\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#2 C:\Users\rajat\Local Sites\ecomm\app\public\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#3 C:\Users\rajat\Local Sites\ecomm\app\public\wp-admin\admin-ajax.php(192): do_action('wp_ajax_element...')
+#4 {main}
+  thrown in C:\Users\rajat\Local Sites\ecomm\app\public\wp-content\plugins\elementor\modules\ai\module.php on line 351
+[04-Sep-2025 18:16:12 UTC] PHP Fatal error:  Uncaught Error: Call to a member function get_gallery_image_ids() on bool in C:\Users\rajat\Local Sites\ecomm\app\public\wp-content\plugins\elementor\modules\ai\module.php:351
+Stack trace:
+#0 C:\Users\rajat\Local Sites\ecomm\app\public\wp-includes\class-wp-hook.php(324): Elementor\Modules\Ai\Module->get_product_images_ajax('')
+#1 C:\Users\rajat\Local Sites\ecomm\app\public\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#2 C:\Users\rajat\Local Sites\ecomm\app\public\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#3 C:\Users\rajat\Local Sites\ecomm\app\public\wp-admin\admin-ajax.php(192): do_action('wp_ajax_element...')
+#4 {main}
+  thrown in C:\Users\rajat\Local Sites\ecomm\app\public\wp-content\plugins\elementor\modules\ai\module.php on line 351
+[04-Sep-2025 18:17:44 UTC] PHP Fatal error:  Uncaught Error: Call to a member function get_gallery_image_ids() on bool in C:\Users\rajat\Local Sites\ecomm\app\public\wp-content\plugins\elementor\modules\ai\module.php:351
+Stack trace:
+#0 C:\Users\rajat\Local Sites\ecomm\app\public\wp-includes\class-wp-hook.php(324): Elementor\Modules\Ai\Module->get_product_images_ajax('')
+#1 C:\Users\rajat\Local Sites\ecomm\app\public\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#2 C:\Users\rajat\Local Sites\ecomm\app\public\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#3 C:\Users\rajat\Local Sites\ecomm\app\public\wp-admin\admin-ajax.php(192): do_action('wp_ajax_element...')
+#4 {main}
+  thrown in C:\Users\rajat\Local Sites\ecomm\app\public\wp-content\plugins\elementor\modules\ai\module.php on line 351
+[04-Sep-2025 18:18:53 UTC] PHP Fatal error:  Uncaught Error: Call to a member function get_gallery_image_ids() on bool in C:\Users\rajat\Local Sites\ecomm\app\public\wp-content\plugins\elementor\modules\ai\module.php:351
+Stack trace:
+#0 C:\Users\rajat\Local Sites\ecomm\app\public\wp-includes\class-wp-hook.php(324): Elementor\Modules\Ai\Module->get_product_images_ajax('')
+#1 C:\Users\rajat\Local Sites\ecomm\app\public\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#2 C:\Users\rajat\Local Sites\ecomm\app\public\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#3 C:\Users\rajat\Local Sites\ecomm\app\public\wp-admin\admin-ajax.php(192): do_action('wp_ajax_element...')
+#4 {main}
+  thrown in C:\Users\rajat\Local Sites\ecomm\app\public\wp-content\plugins\elementor\modules\ai\module.php on line 351
+[04-Sep-2025 18:20:00 UTC] PHP Fatal error:  Uncaught Error: Call to a member function get_gallery_image_ids() on bool in C:\Users\rajat\Local Sites\ecomm\app\public\wp-content\plugins\elementor\modules\ai\module.php:351
+Stack trace:
+#0 C:\Users\rajat\Local Sites\ecomm\app\public\wp-includes\class-wp-hook.php(324): Elementor\Modules\Ai\Module->get_product_images_ajax('')
+#1 C:\Users\rajat\Local Sites\ecomm\app\public\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#2 C:\Users\rajat\Local Sites\ecomm\app\public\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#3 C:\Users\rajat\Local Sites\ecomm\app\public\wp-admin\admin-ajax.php(192): do_action('wp_ajax_element...')
+#4 {main}
+  thrown in C:\Users\rajat\Local Sites\ecomm\app\public\wp-content\plugins\elementor\modules\ai\module.php on line 351
+[04-Sep-2025 18:21:20 UTC] PHP Fatal error:  Uncaught Error: Call to a member function get_gallery_image_ids() on bool in C:\Users\rajat\Local Sites\ecomm\app\public\wp-content\plugins\elementor\modules\ai\module.php:351
+Stack trace:
+#0 C:\Users\rajat\Local Sites\ecomm\app\public\wp-includes\class-wp-hook.php(324): Elementor\Modules\Ai\Module->get_product_images_ajax('')
+#1 C:\Users\rajat\Local Sites\ecomm\app\public\wp-includes\class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#2 C:\Users\rajat\Local Sites\ecomm\app\public\wp-includes\plugin.php(517): WP_Hook->do_action(Array)
+#3 C:\Users\rajat\Local Sites\ecomm\app\public\wp-admin\admin-ajax.php(192): do_action('wp_ajax_element...')
+#4 {main}
+  thrown in C:\Users\rajat\Local Sites\ecomm\app\public\wp-content\plugins\elementor\modules\ai\module.php on line 351
